@@ -5,7 +5,7 @@ import { billionverifyActions } from "./actions.ts";
 /** BillionVerify email verification: single addresses, up to 50 per request, or whole files. */
 export const provider: ProviderDefinition = {
   service: "billionverify",
-  displayName: "BillionVerify",
+  displayName: "Email Checker",
   categories: ["Communication", "Marketing"],
   authTypes: ["api_key"],
   auth: [
